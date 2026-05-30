@@ -1,0 +1,24 @@
+{
+  "name": "propofol_pebble_induction",
+  "author": "Yasuyuki Suzuki",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Propofol Induction",
+    "uuid": "4b183691-56fb-4d48-a25f-b29c99292717",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "basalt",
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "resources": {
+      "media": []
+    }
+  }
+}
